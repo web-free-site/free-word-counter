@@ -50,6 +50,20 @@ export function HomeEnContent({
           >
             estimating speaking time for a speech
           </Link>
+          ,{" "}
+          <Link
+            href="/how-many-pages-is-1000-words/"
+            className="text-forest underline-offset-2 hover:text-gold hover:underline"
+          >
+            how many pages 1,000 words is
+          </Link>
+          , and{" "}
+          <Link
+            href="/how-to-count-words-without-spaces-and-characters/"
+            className="text-forest underline-offset-2 hover:text-gold hover:underline"
+          >
+            counting characters with and without spaces
+          </Link>
           . Browse more privacy-friendly utilities on{" "}
           <a
             href="https://web-free.site/"
